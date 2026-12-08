@@ -4,7 +4,8 @@ packages:
 
 allowBuilds:
   'esbuild': true
+  'koffi': true
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - yargs@18.2.0
+  - yargs@18.2.1

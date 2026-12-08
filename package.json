@@ -17,7 +17,7 @@
   "dependencies": {
     "bumpp": "12.3.0",
     "only-allow": "1.2.2",
-    "yargs": "18.2.0",
+    "yargs": "18.2.1",
     "yoctocolors": "2.2.0"
   }
 }
